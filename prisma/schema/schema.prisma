@@ -5,3 +5,9 @@ generator client {
 datasource db {
   provider = "mysql"
 }
+git filter-branch -f --env-filter '
+export GIT_COMMITTER_NAME="pmppiyas"
+export GIT_COMMITTER_EMAIL="princemahmudpiyas@gmail.com"
+export GIT_AUTHOR_NAME="pmppiyas"
+export GIT_AUTHOR_EMAIL="princemahmudpiyas@gmail.com"
+' --tag-name-filter cat -- --branches --tags
